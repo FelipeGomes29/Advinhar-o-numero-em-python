@@ -35,6 +35,3 @@ Digite seu palpite: 25
 Dica: Número maior
 Digite seu palpite: 30
 Parabéns! Você acertou em 3 tentativa(s). O número era 30.
-🐍 Python 3
-
-📦 Módulo random
